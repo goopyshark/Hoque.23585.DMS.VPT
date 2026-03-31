@@ -1,20 +1,22 @@
-1|Jett|Ascent|22|14|5|31.5|true|2026-03-01|Strong entry fragging
-2|Sova|Bind|18|12|9|27.0|true|2026-03-02|Good recon usage
-3|Omen|Haven|15|16|7|21.4|false|2026-03-03|Late round mistakes
-4|Phoenix|Split|24|18|4|29.8|true|2026-03-04|Won key duels
-5|Sage|Icebox|10|11|13|18.6|true|2026-03-05|Strong support game
-6|Reyna|Lotus|28|17|3|35.2|true|2026-03-06|High confidence match
-7|Killjoy|Sunset|14|10|11|22.7|true|2026-03-07|Great site hold
-8|Brimstone|Pearl|16|15|8|24.1|false|2026-03-08|Utility timing off
-9|Skye|Breeze|19|13|10|26.5|true|2026-03-09|Strong flash support
-10|Chamber|Ascent|21|19|2|33.0|false|2026-03-10|Missed late shots
-11|Fade|Bind|17|14|12|20.3|true|2026-03-11|Useful haunt info
-12|Cypher|Haven|12|9|14|19.7|true|2026-03-12|Excellent trap setup
-13|Neon|Split|26|20|6|30.1|false|2026-03-13|Aggressive but risky
-14|Viper|Icebox|13|11|9|23.4|true|2026-03-14|Good wall placement
-15|Raze|Lotus|25|18|5|32.6|true|2026-03-15|Strong explosive entry
-16|Harbor|Sunset|11|15|12|17.9|false|2026-03-16|Utility could improve
-17|Breach|Pearl|20|16|11|25.8|true|2026-03-17|Great stun combos
-18|Astra|Breeze|14|17|8|21.0|false|2026-03-18|Slow site retakes
-19|Yoru|Ascent|23|21|4|28.9|true|2026-03-19|Good lurk timing
-20|Deadlock|Bind|9|12|15|16.8|false|2026-03-20|Supportive utility use
+1|Jett|Ascent|28|12|6|32.5|true|2026-03-01|Strong entry fragging
+2|Phoenix|Bind|24|15|5|29.1|false|2026-03-01|Lost clutch rounds
+3|Sova|Haven|18|10|14|27.3|true|2026-03-02|Great recon usage
+4|Viper|Split|21|9|7|31.0|true|2026-03-02|Excellent site control
+5|Sage|Icebox|10|14|12|22.4|false|2026-03-03|Support heavy game
+6|Reyna|Fracture|30|17|4|35.2|true|2026-03-03|High kill carry
+7|Chamber|Pearl|26|11|3|33.8|true|2026-03-04|Sniper dominance
+8|Raze|Lotus|22|16|8|28.7|false|2026-03-04|Utility damage good
+9|Jett|Ascent|27|13|5|34.1|true|2026-03-05|Consistent aim
+10|Brimstone|Bind|12|10|15|20.6|true|2026-03-05|Strong smokes
+11|Skye|Haven|19|14|11|26.9|false|2026-03-06|Good flashes
+12|Killjoy|Split|23|12|6|30.5|true|2026-03-06|Site lockdown strong
+13|Omen|Icebox|17|13|9|25.8|true|2026-03-07|Clutch plays
+14|Breach|Fracture|20|15|10|27.7|false|2026-03-07|Good stun usage
+15|Jett|Pearl|29|11|4|36.0|true|2026-03-08|MVP performance
+16|Astra|Lotus|14|9|13|24.3|true|2026-03-08|Great utility timing
+17|Fade|Ascent|21|12|8|29.9|true|2026-03-09|Info gathering solid
+18|Cypher|Bind|25|10|5|32.7|true|2026-03-09|Trap setups effective
+19|KAYO|Haven|18|16|7|26.1|false|2026-03-10|Suppression useful
+20|Raze|Split|31|14|6|34.8|true|2026-03-10|Explosive plays
+21|Sage|Ascent|4|6|3|22.0|true|2026-03-29|impatient
+22|Viper|Breeze|2|20|1|100.0|false|2026-03-30|Shoot more

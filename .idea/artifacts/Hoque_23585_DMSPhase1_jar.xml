@@ -2,7 +2,7 @@
   <artifact type="jar" name="Hoque.23585.DMSPhase1:jar">
     <output-path>$PROJECT_DIR$/out/artifacts/Hoque_23585_DMSPhase1_jar</output-path>
     <root id="archive" name="Hoque.23585.DMSPhase1.jar">
-      <element id="module-output" name="Hoque.23585.DMSPhase1" />
+      <element id="module-output" name="Hoque.23585.DMS.VPT" />
     </root>
   </artifact>
 </component>

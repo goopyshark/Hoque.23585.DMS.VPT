@@ -1,8 +1,10 @@
 package com.vpt;
+
 import java.io.File;
 import java.io.FileNotFoundException;
 import java.io.PrintWriter;
 import java.util.ArrayList;
+import java.util.List;
 import java.util.Scanner;
 
 /**
@@ -17,7 +19,7 @@ import java.util.Scanner;
  * - generating the custom mathematical summary
  * - saving all current data back to the text file
  *
- * This class supports the CRUD requirements and custom feature for Phase 1.
+ * This class supports the CRUD requirements and custom feature.
  */
 public class MatchManager {
     private ArrayList<MatchRecord> matches;
@@ -116,6 +118,15 @@ public class MatchManager {
     }
 
     /**
+     * Returns all matches as a List for GUI display.
+     *
+     * @return copy of all stored matches
+     */
+    public List<MatchRecord> getAllMatches() {
+        return new ArrayList<>(matches);
+    }
+
+    /**
      * Adds a new MatchRecord if the ID does not already exist.
      * If successful, the updated list is automatically saved back to the file.
      *
@@ -129,6 +140,16 @@ public class MatchManager {
 
         matches.add(match);
         return saveAfterChange("Match added successfully.");
+    }
+
+    /**
+     * GUI helper: returns true if a match with the given ID already exists.
+     *
+     * @param matchId ID to check
+     * @return true if found, otherwise false
+     */
+    public boolean exists(int matchId) {
+        return findMatchById(matchId) != null;
     }
 
     /**
@@ -165,6 +186,24 @@ public class MatchManager {
     }
 
     /**
+     * GUI helper: boolean version of delete for button-based GUI flows.
+     *
+     * @param matchId ID to delete
+     * @return true if removed, otherwise false
+     */
+    public boolean deleteMatch(int matchId) {
+        MatchRecord match = findMatchById(matchId);
+
+        if (match == null) {
+            return false;
+        }
+
+        matches.remove(match);
+        saveToFile();
+        return true;
+    }
+
+    /**
      * Updates a specific field in a specific MatchRecord.
      * If the update succeeds, the updated list is automatically saved back to the file.
      *
@@ -187,6 +226,19 @@ public class MatchManager {
         }
 
         return result;
+    }
+
+    /**
+     * GUI helper: boolean version of update for dialog/menu-based GUI flows.
+     *
+     * @param matchId record ID
+     * @param fieldName field to update
+     * @param newValue replacement value
+     * @return true if update succeeded, otherwise false
+     */
+    public boolean updateField(int matchId, String fieldName, String newValue) {
+        String result = updateMatch(matchId, fieldName, newValue);
+        return result.toLowerCase().contains("successfully");
     }
 
     /**
@@ -269,6 +321,17 @@ public class MatchManager {
         } catch (FileNotFoundException e) {
             return "Error saving file.";
         }
+    }
+
+    /**
+     * Optional overload for GUI use if you want to pass a file path directly.
+     *
+     * @param filePath file path to save to
+     * @return save status message
+     */
+    public String saveToFile(String filePath) {
+        currentFilePath = filePath;
+        return saveToFile();
     }
 
     /**

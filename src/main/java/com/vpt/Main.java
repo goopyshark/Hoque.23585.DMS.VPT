@@ -9,7 +9,6 @@ package com.vpt;
  */
 public class Main {
     public static void main(String[] args) {
-        VPTApplication app = new VPTApplication();
-        System.out.println(app.run());
+        new VPTGui();
     }
 }
